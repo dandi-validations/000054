@@ -1,0 +1,357 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-19T12:39:15+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-19T12:39:15+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 000054 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000054 --output ./derivatives bash './code/run.sh' '.' '000054' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000054/draft/dandiset.yaml?versionId=gcJ3cv.BpH.8E9pgmaX4M8HoocwazDdg'"...
+2026-12-19T12:39:15+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000054 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F1/sub-F1_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F1/sub-F1_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F1/sub-F1_ses-training-day1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F1/sub-F1_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F1/sub-F1_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F1/sub-F1_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F1/sub-F1_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F2/sub-F2_ses-testing-day11_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F2/sub-F2_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F2/sub-F2_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F2/sub-F2_ses-training-day1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F2/sub-F2_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F2/sub-F2_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F3/sub-F3_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F3/sub-F3_ses-training-day1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F2/sub-F2_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F3/sub-F3_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F2/sub-F2_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F3/sub-F3_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F3/sub-F3_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F4/sub-F4_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F4/sub-F4_ses-testing-day11_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F4/sub-F4_ses-testing-day12_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F4/sub-F4_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F4/sub-F4_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F5/sub-F5_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F4/sub-F4_ses-training-day1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F5/sub-F5_ses-testing-day12_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F4/sub-F4_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F5/sub-F5_ses-testing-day11_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F4/sub-F4_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F4/sub-F4_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F5/sub-F5_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F5/sub-F5_ses-training-day1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F5/sub-F5_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F5/sub-F5_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F5/sub-F5_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F5/sub-F5_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F6/sub-F6_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F6/sub-F6_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F6/sub-F6_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F6/sub-F6_ses-training-day1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F6/sub-F6_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-testing-day11_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-testing-day12_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F6/sub-F6_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-testing-day13_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-F6/sub-F6_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-testing-day17_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-testing-day14_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-training-day1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-testing-day19_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD1/sub-FD1_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD2/sub-FD2_ses-testing-day15_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD2/sub-FD2_ses-testing-day16_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD2/sub-FD2_ses-testing-day22_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD2/sub-FD2_ses-testing-day23_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD2/sub-FD2_ses-training-day1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD2/sub-FD2_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD2/sub-FD2_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD2/sub-FD2_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD2/sub-FD2_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD3/sub-FD3_ses-training-day1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD2/sub-FD2_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD3/sub-FD3_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD3/sub-FD3_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD3/sub-FD3_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-testing-day15_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-testing-day23_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-testing-day16_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-training-day1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-testing-day22_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-testing-day17_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-FD4/sub-FD4_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R1/sub-R1_ses-testing-day11_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R1/sub-R1_ses-testing-day12_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R1/sub-R1_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R1/sub-R1_ses-training-day1-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R1/sub-R1_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R1/sub-R1_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R1/sub-R1_ses-training-day1-2_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R1/sub-R1_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R1/sub-R1_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R1/sub-R1_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-testing-day11_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-testing-day12_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-training-day1-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-training-day1-2_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-testing-day13_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R3/sub-R3_ses-testing-day11_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R3/sub-R3_ses-testing-day12_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R2/sub-R2_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R3/sub-R3_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R3/sub-R3_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R3/sub-R3_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R3/sub-R3_ses-training-day1-1_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R3/sub-R3_ses-training-day1-2_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R3/sub-R3_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R3/sub-R3_ses-training-day5_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R3/sub-R3_ses-training-day7_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R4/sub-R4_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R4/sub-R4_ses-testing-day12_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R4/sub-R4_ses-testing-day11_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R4/sub-R4_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R4/sub-R4_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R4/sub-R4_ses-training-day3_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R4/sub-R4_ses-training-day6_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R6/sub-R6_ses-testing-day10_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R6/sub-R6_ses-testing-day9_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000054/sub-R6/sub-R6_ses-testing-day8_behavior+ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 123)
+Registered 123 of 123 files with their S3 URLs (none downloaded).
+Left out 3 files that the manifest gives no SHA-256 digest. Each is reported as an error.
+=== Validating Dandiset 000054 (--missing-file-content=stream, -J 8) ===
+2026-12-19 12:39:22,936 [    INFO] Validating 123 files
+2026-12-19 12:39:33,593 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:34,282 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:34,660 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:34,680 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:34,693 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:34,715 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:34,731 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:34,808 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:36,223 [    INFO] [1/123] sub-F1/sub-F1_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:36,354 [    INFO] [2/123] sub-F1/sub-F1_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:36,668 [    INFO] [3/123] sub-F1/sub-F1_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:36,694 [    INFO] [4/123] sub-F1/sub-F1_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:36,754 [    INFO] [5/123] sub-F1/sub-F1_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:36,854 [    INFO] [6/123] sub-F1/sub-F1_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:36,876 [    INFO] [7/123] sub-R3/sub-R3_ses-training-day1-1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:36,965 [    INFO] [8/123] sub-F1/sub-F1_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:41,149 [    INFO] [9/123] sub-R3/sub-R3_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:41,751 [    INFO] [10/123] sub-R3/sub-R3_ses-training-day1-2_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:41,861 [    INFO] [11/123] sub-R3/sub-R3_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:41,918 [    INFO] [12/123] sub-R3/sub-R3_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:42,314 [    INFO] [13/123] sub-R3/sub-R3_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:42,332 [    INFO] [14/123] sub-R3/sub-R3_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:42,668 [    INFO] [15/123] sub-R3/sub-R3_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:42,888 [    INFO] [16/123] sub-R3/sub-R3_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:46,547 [    INFO] [17/123] sub-R3/sub-R3_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:47,269 [    INFO] [18/123] sub-F6/sub-F6_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:47,554 [    INFO] [19/123] sub-F6/sub-F6_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:47,650 [    INFO] [20/123] sub-F6/sub-F6_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:47,776 [    INFO] [21/123] sub-F6/sub-F6_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:48,156 [    INFO] [22/123] sub-F6/sub-F6_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:48,357 [    INFO] [23/123] sub-F6/sub-F6_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:48,588 [    INFO] [24/123] sub-F6/sub-F6_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:51,314 [    INFO] [25/123] sub-F4/sub-F4_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:52,687 [    INFO] [26/123] sub-F4/sub-F4_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:52,728 [    INFO] [27/123] sub-F4/sub-F4_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:53,089 [    INFO] [28/123] sub-F4/sub-F4_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:53,225 [    INFO] [29/123] sub-F4/sub-F4_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:53,504 [    INFO] [30/123] sub-F4/sub-F4_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:53,735 [    INFO] [31/123] sub-F4/sub-F4_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:53,779 [    INFO] [32/123] sub-F4/sub-F4_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:56,435 [    INFO] [33/123] sub-F4/sub-F4_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:57,649 [    INFO] [34/123] sub-R1/sub-R1_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:58,098 [    INFO] [35/123] sub-R1/sub-R1_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:59,036 [    INFO] [36/123] sub-R1/sub-R1_ses-training-day1-1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:59,055 [    INFO] [37/123] sub-R1/sub-R1_ses-training-day1-2_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:59,162 [    INFO] [38/123] sub-R1/sub-R1_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:59,254 [    INFO] [39/123] sub-R1/sub-R1_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:39:59,292 [    INFO] [40/123] sub-R1/sub-R1_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:01,854 [    INFO] [41/123] sub-R1/sub-R1_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:02,888 [    INFO] [42/123] sub-R1/sub-R1_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:02,931 [    INFO] [43/123] sub-R1/sub-R1_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:03,693 [    INFO] [44/123] sub-R2/sub-R2_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:04,214 [    INFO] [45/123] sub-R2/sub-R2_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:04,614 [    INFO] [46/123] sub-R2/sub-R2_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:04,810 [    INFO] [47/123] sub-R2/sub-R2_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:05,297 [    INFO] [48/123] sub-R2/sub-R2_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:06,995 [    INFO] [49/123] sub-R2/sub-R2_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:07,868 [    INFO] [50/123] sub-R2/sub-R2_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:07,879 [    INFO] [51/123] sub-R2/sub-R2_ses-training-day1-2_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:08,737 [    INFO] [52/123] sub-R2/sub-R2_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:08,787 [    INFO] [53/123] sub-R2/sub-R2_ses-training-day1-1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:09,945 [    INFO] [54/123] sub-FD3/sub-FD3_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:10,422 [    INFO] [55/123] sub-R2/sub-R2_ses-testing-day13_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:10,496 [    INFO] [56/123] sub-FD3/sub-FD3_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:11,843 [    INFO] [57/123] sub-FD3/sub-FD3_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:12,773 [    INFO] [58/123] sub-F5/sub-F5_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:13,072 [    INFO] [59/123] sub-FD3/sub-FD3_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:13,569 [    INFO] [60/123] sub-F5/sub-F5_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:13,655 [    INFO] [61/123] sub-F5/sub-F5_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:14,488 [    INFO] [62/123] sub-F5/sub-F5_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:15,438 [    INFO] [63/123] sub-F5/sub-F5_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:15,681 [    INFO] [64/123] sub-F5/sub-F5_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:17,295 [    INFO] [65/123] sub-F5/sub-F5_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:18,096 [    INFO] [66/123] sub-F5/sub-F5_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:18,328 [    INFO] [67/123] sub-F5/sub-F5_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:19,235 [    INFO] [68/123] sub-FD4/sub-FD4_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:19,446 [    INFO] [69/123] sub-FD4/sub-FD4_ses-testing-day15_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:19,962 [    INFO] [70/123] sub-FD4/sub-FD4_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:21,202 [    INFO] [71/123] sub-FD4/sub-FD4_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:21,217 [    INFO] [72/123] sub-FD4/sub-FD4_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:22,514 [    INFO] [73/123] sub-FD4/sub-FD4_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:23,537 [    INFO] [74/123] sub-FD4/sub-FD4_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:23,961 [    INFO] [75/123] sub-FD4/sub-FD4_ses-testing-day16_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:24,424 [    INFO] [76/123] sub-FD4/sub-FD4_ses-testing-day22_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:24,639 [    INFO] [77/123] sub-FD4/sub-FD4_ses-testing-day23_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:25,325 [    INFO] [78/123] sub-FD4/sub-FD4_ses-testing-day17_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:26,430 [    INFO] [79/123] sub-F2/sub-F2_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:26,909 [    INFO] [80/123] sub-F2/sub-F2_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:27,857 [    INFO] [81/123] sub-F2/sub-F2_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:28,723 [    INFO] [82/123] sub-F2/sub-F2_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:29,310 [    INFO] [83/123] sub-F2/sub-F2_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:29,811 [    INFO] [84/123] sub-F2/sub-F2_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:30,282 [    INFO] [85/123] sub-F2/sub-F2_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:30,451 [    INFO] [86/123] sub-F2/sub-F2_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:31,455 [    INFO] [87/123] sub-R4/sub-R4_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:32,161 [    INFO] [88/123] sub-R4/sub-R4_ses-training-day6_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:33,387 [    INFO] [89/123] sub-R4/sub-R4_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:33,721 [    INFO] [90/123] sub-R4/sub-R4_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:34,371 [    INFO] [91/123] sub-R4/sub-R4_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:34,449 [    INFO] [92/123] sub-R4/sub-R4_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:35,314 [    INFO] [93/123] sub-R4/sub-R4_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:35,983 [    INFO] [94/123] sub-FD1/sub-FD1_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:37,046 [    INFO] [95/123] sub-FD1/sub-FD1_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:37,670 [    INFO] [96/123] sub-FD1/sub-FD1_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:38,401 [    INFO] [97/123] sub-FD1/sub-FD1_ses-testing-day13_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:38,561 [    INFO] [98/123] sub-FD1/sub-FD1_ses-testing-day14_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:39,214 [    INFO] [99/123] sub-FD1/sub-FD1_ses-testing-day17_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:39,420 [    INFO] [100/123] sub-FD1/sub-FD1_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:40,195 [    INFO] [101/123] sub-FD1/sub-FD1_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:41,498 [    INFO] [102/123] sub-FD1/sub-FD1_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:42,483 [    INFO] [103/123] sub-FD1/sub-FD1_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:42,818 [    INFO] [104/123] sub-FD1/sub-FD1_ses-testing-day19_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:43,188 [    INFO] [105/123] sub-F3/sub-F3_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:43,597 [    INFO] [106/123] sub-FD1/sub-FD1_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:43,733 [    INFO] [107/123] sub-F3/sub-F3_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:44,002 [    INFO] [108/123] sub-F3/sub-F3_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:44,537 [    INFO] [109/123] sub-F3/sub-F3_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:46,064 [    INFO] [110/123] sub-F3/sub-F3_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:47,075 [    INFO] [111/123] sub-FD2/sub-FD2_ses-testing-day22_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:47,823 [    INFO] [112/123] sub-FD2/sub-FD2_ses-testing-day16_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:48,371 [    INFO] [113/123] sub-FD2/sub-FD2_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:48,517 [    INFO] [114/123] sub-FD2/sub-FD2_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:48,844 [    INFO] [115/123] sub-FD2/sub-FD2_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:49,261 [    INFO] [116/123] sub-FD2/sub-FD2_ses-testing-day23_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:49,533 [    INFO] [117/123] sub-FD2/sub-FD2_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:51,278 [    INFO] [118/123] sub-FD2/sub-FD2_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:52,572 [    INFO] [119/123] sub-FD2/sub-FD2_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:52,999 [    INFO] [120/123] sub-FD2/sub-FD2_ses-testing-day15_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:53,482 [    INFO] [121/123] sub-R6/sub-R6_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:53,511 [    INFO] [122/123] sub-R6/sub-R6_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:53,833 [    INFO] [123/123] sub-R6/sub-R6_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-19 12:40:55,228 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1476
+By severity:
+  WARNING: 1353
+  INFO: 123
+By validator:
+  nwbinspector: 1353
+  dandi: 123
+By standard:
+  N/A: 1353
+  DANDI-LAYOUT: 123
+2026-12-19 12:40:55,232 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.39.20Z-3871.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-19 12:40:55,890 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.40.55Z-31843.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000054/000054/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000054/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-19T12:41:00+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 000054 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000054 --output ./derivatives bash './code/run.sh' '.' '000054' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000054/draft/dandiset.yaml?versionId=gcJ3cv.BpH.8E9pgmaX4M8HoocwazDdg'
+Log files location: ./logs/duct_
+Wall Clock Time: 104.902 sec
+Memory Peak Usage (RSS): 2.2 GB
+Memory Average Usage (RSS): 1.8 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 178.0 GB
+Memory Peak Percentage: 12.20%
+Memory Average Percentage: 9.96%
+CPU Peak Usage: 482.50%
+Average CPU Usage: 174.13%
+

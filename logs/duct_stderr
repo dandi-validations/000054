@@ -1,0 +1,155 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:32:13,649 [    INFO] Validating 123 files
+2026-12-26 13:32:24,553 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:24,556 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:24,790 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:24,851 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:24,927 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:25,044 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:25,293 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:25,341 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:32:27,085 [    INFO] [1/123] sub-F1/sub-F1_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:27,172 [    INFO] [2/123] sub-F1/sub-F1_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:27,291 [    INFO] [3/123] sub-F1/sub-F1_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:27,308 [    INFO] [4/123] sub-F1/sub-F1_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:27,331 [    INFO] [5/123] sub-F1/sub-F1_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:27,712 [    INFO] [6/123] sub-F1/sub-F1_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:28,020 [    INFO] [7/123] sub-F1/sub-F1_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:28,020 [    INFO] [8/123] sub-R3/sub-R3_ses-training-day1-1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:32,084 [    INFO] [9/123] sub-R3/sub-R3_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:32,540 [    INFO] [10/123] sub-R3/sub-R3_ses-training-day1-2_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:32,885 [    INFO] [11/123] sub-R3/sub-R3_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:33,069 [    INFO] [12/123] sub-R3/sub-R3_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:33,362 [    INFO] [13/123] sub-R3/sub-R3_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:33,557 [    INFO] [14/123] sub-R3/sub-R3_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:34,128 [    INFO] [15/123] sub-R3/sub-R3_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:34,230 [    INFO] [16/123] sub-R3/sub-R3_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:37,248 [    INFO] [17/123] sub-R3/sub-R3_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:38,454 [    INFO] [18/123] sub-F6/sub-F6_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:38,524 [    INFO] [19/123] sub-F6/sub-F6_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:38,945 [    INFO] [20/123] sub-F6/sub-F6_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:39,186 [    INFO] [21/123] sub-F6/sub-F6_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:39,706 [    INFO] [22/123] sub-F6/sub-F6_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:40,339 [    INFO] [23/123] sub-F6/sub-F6_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:40,780 [    INFO] [24/123] sub-F6/sub-F6_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:43,060 [    INFO] [25/123] sub-F4/sub-F4_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:44,203 [    INFO] [26/123] sub-F4/sub-F4_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:44,381 [    INFO] [27/123] sub-F4/sub-F4_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:44,484 [    INFO] [28/123] sub-F4/sub-F4_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:45,224 [    INFO] [29/123] sub-F4/sub-F4_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:45,439 [    INFO] [30/123] sub-F4/sub-F4_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:46,198 [    INFO] [31/123] sub-F4/sub-F4_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:47,412 [    INFO] [32/123] sub-F4/sub-F4_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:48,299 [    INFO] [33/123] sub-F4/sub-F4_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:49,773 [    INFO] [34/123] sub-R1/sub-R1_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:49,999 [    INFO] [35/123] sub-R1/sub-R1_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:50,186 [    INFO] [36/123] sub-R1/sub-R1_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:50,382 [    INFO] [37/123] sub-R1/sub-R1_ses-training-day1-1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:51,243 [    INFO] [38/123] sub-R1/sub-R1_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:52,284 [    INFO] [39/123] sub-R1/sub-R1_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:52,652 [    INFO] [40/123] sub-R1/sub-R1_ses-training-day1-2_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:53,780 [    INFO] [41/123] sub-R1/sub-R1_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:55,443 [    INFO] [42/123] sub-R1/sub-R1_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:55,524 [    INFO] [43/123] sub-R1/sub-R1_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:55,649 [    INFO] [44/123] sub-R2/sub-R2_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:55,871 [    INFO] [45/123] sub-R2/sub-R2_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:56,650 [    INFO] [46/123] sub-R2/sub-R2_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:57,495 [    INFO] [47/123] sub-R2/sub-R2_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:57,865 [    INFO] [48/123] sub-R2/sub-R2_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-26 13:32:59,756 [    INFO] [49/123] sub-R2/sub-R2_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:00,790 [    INFO] [50/123] sub-R2/sub-R2_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:01,074 [    INFO] [51/123] sub-R2/sub-R2_ses-training-day1-1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:01,126 [    INFO] [52/123] sub-R2/sub-R2_ses-training-day1-2_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:01,220 [    INFO] [53/123] sub-R2/sub-R2_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:02,194 [    INFO] [54/123] sub-R2/sub-R2_ses-testing-day13_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:03,606 [    INFO] [55/123] sub-FD3/sub-FD3_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:03,620 [    INFO] [56/123] sub-FD3/sub-FD3_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:05,684 [    INFO] [57/123] sub-FD3/sub-FD3_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:06,383 [    INFO] [58/123] sub-F5/sub-F5_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:06,866 [    INFO] [59/123] sub-F5/sub-F5_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:07,107 [    INFO] [60/123] sub-FD3/sub-FD3_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:07,315 [    INFO] [61/123] sub-F5/sub-F5_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:07,340 [    INFO] [62/123] sub-F5/sub-F5_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:09,405 [    INFO] [63/123] sub-F5/sub-F5_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:09,549 [    INFO] [64/123] sub-F5/sub-F5_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:11,271 [    INFO] [65/123] sub-F5/sub-F5_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:12,287 [    INFO] [66/123] sub-F5/sub-F5_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:13,024 [    INFO] [67/123] sub-F5/sub-F5_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:13,620 [    INFO] [68/123] sub-FD4/sub-FD4_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:13,676 [    INFO] [69/123] sub-FD4/sub-FD4_ses-testing-day15_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:14,045 [    INFO] [70/123] sub-FD4/sub-FD4_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:15,181 [    INFO] [71/123] sub-FD4/sub-FD4_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:15,567 [    INFO] [72/123] sub-FD4/sub-FD4_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:17,222 [    INFO] [73/123] sub-FD4/sub-FD4_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:18,257 [    INFO] [74/123] sub-FD4/sub-FD4_ses-testing-day16_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:18,359 [    INFO] [75/123] sub-FD4/sub-FD4_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:18,972 [    INFO] [76/123] sub-FD4/sub-FD4_ses-testing-day22_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:19,074 [    INFO] [77/123] sub-FD4/sub-FD4_ses-testing-day23_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:19,906 [    INFO] [78/123] sub-FD4/sub-FD4_ses-testing-day17_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:20,798 [    INFO] [79/123] sub-F2/sub-F2_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:21,278 [    INFO] [80/123] sub-F2/sub-F2_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:22,978 [    INFO] [81/123] sub-F2/sub-F2_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:24,275 [    INFO] [82/123] sub-F2/sub-F2_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:24,528 [    INFO] [83/123] sub-F2/sub-F2_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:24,571 [    INFO] [84/123] sub-F2/sub-F2_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:24,739 [    INFO] [85/123] sub-F2/sub-F2_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:25,883 [    INFO] [86/123] sub-F2/sub-F2_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:26,092 [    INFO] [87/123] sub-R4/sub-R4_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:27,060 [    INFO] [88/123] sub-R4/sub-R4_ses-training-day6_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:28,518 [    INFO] [89/123] sub-R4/sub-R4_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:29,324 [    INFO] [90/123] sub-R4/sub-R4_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:30,005 [    INFO] [91/123] sub-R4/sub-R4_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:30,098 [    INFO] [92/123] sub-R4/sub-R4_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:30,933 [    INFO] [93/123] sub-R4/sub-R4_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:31,662 [    INFO] [94/123] sub-FD1/sub-FD1_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:32,362 [    INFO] [95/123] sub-FD1/sub-FD1_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:33,412 [    INFO] [96/123] sub-FD1/sub-FD1_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:33,643 [    INFO] [97/123] sub-FD1/sub-FD1_ses-testing-day13_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:34,979 [    INFO] [98/123] sub-FD1/sub-FD1_ses-testing-day14_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:35,227 [    INFO] [99/123] sub-FD1/sub-FD1_ses-testing-day11_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:36,141 [    INFO] [100/123] sub-FD1/sub-FD1_ses-testing-day17_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:36,400 [    INFO] [101/123] sub-FD1/sub-FD1_ses-testing-day12_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:37,270 [    INFO] [102/123] sub-FD1/sub-FD1_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:38,556 [    INFO] [103/123] sub-FD1/sub-FD1_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:39,310 [    INFO] [104/123] sub-FD1/sub-FD1_ses-testing-day19_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:39,501 [    INFO] [105/123] sub-FD1/sub-FD1_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:40,568 [    INFO] [106/123] sub-F3/sub-F3_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:40,703 [    INFO] [107/123] sub-F3/sub-F3_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:41,606 [    INFO] [108/123] sub-F3/sub-F3_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:41,873 [    INFO] [109/123] sub-F3/sub-F3_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:42,464 [    INFO] [110/123] sub-F3/sub-F3_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:43,526 [    INFO] [111/123] sub-FD2/sub-FD2_ses-testing-day22_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:44,835 [    INFO] [112/123] sub-FD2/sub-FD2_ses-testing-day16_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:45,364 [    INFO] [113/123] sub-FD2/sub-FD2_ses-training-day3_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:46,017 [    INFO] [114/123] sub-FD2/sub-FD2_ses-training-day5_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:46,522 [    INFO] [115/123] sub-FD2/sub-FD2_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:47,351 [    INFO] [116/123] sub-FD2/sub-FD2_ses-testing-day23_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:47,502 [    INFO] [117/123] sub-FD2/sub-FD2_ses-training-day1_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:48,038 [    INFO] [118/123] sub-FD2/sub-FD2_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:48,862 [    INFO] [119/123] sub-FD2/sub-FD2_ses-training-day7_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:50,322 [    INFO] [120/123] sub-FD2/sub-FD2_ses-testing-day15_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:51,122 [    INFO] [121/123] sub-R6/sub-R6_ses-testing-day10_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:51,744 [    INFO] [122/123] sub-R6/sub-R6_ses-testing-day8_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:51,981 [    INFO] [123/123] sub-R6/sub-R6_ses-testing-day9_behavior+ophys.nwb: 11 issues
+2026-12-26 13:33:53,577 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1476
+By severity:
+  WARNING: 1353
+  INFO: 123
+By validator:
+  nwbinspector: 1353
+  dandi: 123
+By standard:
+  N/A: 1353
+  DANDI-LAYOUT: 123
+2026-12-26 13:33:53,581 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.32.11Z-4283.log
+2026-12-26 13:33:54,248 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.33.54Z-32264.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
